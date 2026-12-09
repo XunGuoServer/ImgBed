@@ -35,7 +35,7 @@ ENV NODE_ENV=production \
 
 LABEL org.opencontainers.image.version="${APP_VERSION}" \
       org.opencontainers.image.revision="${APP_COMMIT_SHA}" \
-      org.opencontainers.image.source="https://github.com/MarSeventh/CloudFlare-ImgBed"
+      org.opencontainers.image.source="https://github.com/xiaojiuzivip/ImgBed"
 
 COPY --from=dependencies /app/node_modules ./node_modules
 COPY package.json ./

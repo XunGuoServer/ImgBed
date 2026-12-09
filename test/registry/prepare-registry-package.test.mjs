@@ -54,7 +54,7 @@ test('stages only frontend assets, generated metadata, README and LICENSE', asyn
   assert.equal(staged.dependencies, undefined);
   assert.deepEqual(staged.files, ['frontend-dist/', 'LICENSE', 'README.md']);
   assert.deepEqual(staged.publishConfig, { registry: 'https://registry.npmjs.org/', access: 'public' });
-  assert.equal(staged.repository.url, 'https://github.com/MarSeventh/CloudFlare-ImgBed');
+  assert.equal(staged.repository.url, 'https://github.com/xiaojiuzivip/ImgBed');
   assert.deepEqual(staged.sanyueBuild, fixture.manifest);
   const manifest = JSON.parse(await readFile(join(fixture.stagingPath, 'frontend-dist', '.sanyue-build.json'), 'utf8'));
   assert.deepEqual(manifest, fixture.manifest);

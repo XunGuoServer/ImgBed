@@ -7,7 +7,7 @@ import { readBuildManifest } from './build-manifest.mjs';
 const scriptPath = fileURLToPath(import.meta.url);
 const defaultRoot = resolve(dirname(scriptPath), '../../..');
 const defaultManifestPath = join('frontend-dist', '.sanyue-build.json');
-const repositoryUrl = 'https://github.com/MarSeventh/CloudFlare-ImgBed';
+const repositoryUrl = 'https://github.com/xiaojiuzivip/ImgBed';
 
 function isPathWithin(parentPath, childPath) {
   const relativePath = relative(parentPath, childPath);
